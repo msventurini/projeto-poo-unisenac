@@ -15,6 +15,9 @@ let package: Package = Package(
     dependencies: [
         .package(path: "./packages/swift-protobuf"),
         .package(path: "./packages/swift-subprocess"),
+        .package(path: "./packages/grpc-swift-2"),
+        .package(path: "./packages/grpc-swift-protobuf"),
+        .package(path: "./packages/grpc-nio-transport"),
     ],
     targets: [
         .executableTarget(name: "FacilityManager"),
