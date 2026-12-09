@@ -13,7 +13,7 @@ def get_connection() -> PooledMySQLConnection | MySQLConnectionAbstract:
         host="127.0.0.1",
         port="3306",
         user="root",
-        password="",
+        password="teste",
         database="tool_repair_shop"
     )
 
