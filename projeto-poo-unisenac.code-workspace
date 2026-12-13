@@ -1,0 +1,85 @@
+{
+    "folders": [
+        {
+            "path": "./app/py-management-gui",
+            "name": "py-management-gui"
+        },
+        {
+            "path": "./",
+            "name": "All project files"
+        },
+        
+    ],
+    "extensions": {
+       "recommendations": [
+            "detachhead.basedpyright",
+            "ms-python.debugpy",
+            "charliermarsh.ruff",
+            "ms-python.python",
+            "ms-python.vscode-python-envs",
+            "tombi-toml.tombi",
+            "swiftlang.swift-vscode",
+            "llvm-vs-code-extensions.lldb-dap",
+        ]
+    },
+    "settings": {
+        "chat.disableAIFeatures": true,
+        "chat.agent.enabled": false,
+        "chat.agent.thinking.generateTitles": false,
+        "chat.agent.codeBlockProgress": false,
+        "chat.agent.maxRequests": 0,
+        "chat.mcp.discovery.enabled": {
+            "claude-desktop": false,
+            "copilot": false,
+            "windsurf": false,
+            "cursor-global": false,
+            "cursor-workspace": false
+        },
+        "inlineChat.askInChat": false,
+        "inlineChat.fixDiagnostics": false,
+        "inlineChat.notebookAgent": false,
+        "inlineChat.affordance": "off",
+        "chat.inlineAttachments.enabled": false,
+        "chat.inlineChat.agentHost.enabled": false,
+        "editor.inlineSuggest.edits.allowCodeShifting": "never",
+        
+        "telemetry.feedback.enabled": false,
+        "telemetry.editStats.details.enabled": false,
+        "telemetry.editStats.enabled": false,   
+        "git.addAICoAuthor": "off",
+        "tombi.semanticTokens.comments.enabled": true,
+        "tombi.semanticTokens.strings.enabled": true,
+        "[toml]": {
+            "editor.defaultFormatter": "tombi-toml.tombi",
+            "editor.formatOnSave": true
+        },
+        
+        "python.useEnvironmentsExtension": true,
+        "python.languageServer": "None",
+        "basedpyright.analysis.diagnosticMode": "workspace", 
+        "basedpyright.analysis.typeCheckingMode": "all",
+        "basedpyright.analysis.autoSearchPaths": true,
+        "basedpyright.analysis.include": [
+            "/app/py-management-gui/"
+        ],
+        
+        
+        "files.exclude": {
+            "**/.git": true,
+            "**/.svn": true,
+            "**/.hg": true,
+            "**/.jj": true,
+            "**/.DS_Store": true,
+            "**/Thumbs.db": true,
+            "**/.venv": true,
+        },
+        "python.analysis.typeCheckingMode": "off"
+        
+        
+    },
+    "launch": {
+        "configurations": [
+            
+        ]
+    }
+}

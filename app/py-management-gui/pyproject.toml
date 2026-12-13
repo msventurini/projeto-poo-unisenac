@@ -1,5 +1,5 @@
 [project]
-name = "projeto-poo-unisenac"
+name = "py-management-gui"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -7,10 +7,12 @@ authors = [
     { name = "Matheus Silveira Venturini", email = "42521920+msventurini@users.noreply.github.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "podman>=5.8.0",
+]
 
 [project.scripts]
-projeto-poo-unisenac = "projeto_poo_unisenac:main"
+py-management-gui = "py_management_gui:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]

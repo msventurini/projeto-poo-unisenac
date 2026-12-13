@@ -1,6 +1,6 @@
 {
     "files.exclude": {
         "**/*.build": true,
-        "**/*.swiftpm": true,
+        "**/*.swiftpm": true
     }
 }
