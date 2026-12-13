@@ -59,9 +59,9 @@
         "basedpyright.analysis.diagnosticMode": "workspace", 
         "basedpyright.analysis.typeCheckingMode": "all",
         "basedpyright.analysis.autoSearchPaths": true,
-        "basedpyright.analysis.include": [
-            "/app/py-management-gui/"
-        ],
+        "basedpyright.analysis.autoFormatStrings": true,
+        "python.analysis.typeEvaluation.enableReachabilityAnalysis": true,
+        
         
         
         "files.exclude": {
@@ -72,6 +72,7 @@
             "**/.DS_Store": true,
             "**/Thumbs.db": true,
             "**/.venv": true,
+            "**/__pycache__": true,
         },
         "python.analysis.typeCheckingMode": "off"
         
