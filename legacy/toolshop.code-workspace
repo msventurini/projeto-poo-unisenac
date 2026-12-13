@@ -49,6 +49,30 @@
         "swift.createTasksForLibraryProducts": true,
         "swift.backgroundCompilation": true
     },
+    "launch": {
+        "configurations": [
+            {
+                "type": "swift",
+                "request": "launch",
+                "args": [],
+                "cwd": "${workspaceFolder:projeto-poo-unisenac}",
+                "name": "Debug FacilityManager (projeto-poo-unisenac)",
+                "target": "FacilityManager",
+                "configuration": "debug",
+                "preLaunchTask": "swift: Build Debug FacilityManager (projeto-poo-unisenac)"
+            },
+            {
+                "type": "swift",
+                "request": "launch",
+                "args": [],
+                "cwd": "${workspaceFolder:projeto-poo-unisenac}",
+                "name": "Release FacilityManager (projeto-poo-unisenac)",
+                "target": "FacilityManager",
+                "configuration": "release",
+                "preLaunchTask": "swift: Build Release FacilityManager (projeto-poo-unisenac)"
+            }
+        ]
+    },
     
     // "launch": {
     //     "configurations": [
